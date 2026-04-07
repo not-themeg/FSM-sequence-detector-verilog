@@ -1,0 +1,77 @@
+$date
+	Sun Mar 22 17:14:26 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_comparison $end
+$var wire 1 ! out_moore $end
+$var wire 1 " out_mealy $end
+$var reg 1 # clk $end
+$var reg 1 $ in $end
+$var reg 1 % rstn $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0%
+0$
+0#
+0"
+0!
+$end
+#5
+1#
+#10
+0#
+1%
+#15
+1#
+#20
+0#
+1$
+#25
+1#
+#30
+0#
+0$
+#35
+1#
+#40
+0#
+1$
+#45
+1"
+1#
+#50
+0#
+#55
+1!
+0"
+1#
+#60
+0#
+0$
+#65
+0!
+1#
+#70
+0#
+#75
+1#
+#80
+0#
+#85
+1#
+#90
+0#
+#95
+1#
+#100
+0#
